@@ -16,6 +16,8 @@ Use the same `azd` project to create **ITPro**, **DevOps**, or **DataOps** labs.
 - Sufficient regional VM and public-IP quota for the chosen flavor. Review the [ITPro](https://jumpstart.azure.com/azure_jumpstart_arcbox/ITPro/), [DevOps](https://jumpstart.azure.com/azure_jumpstart_arcbox/DevOps/), or [DataOps](https://jumpstart.azure.com/azure_jumpstart_arcbox/DataOps/) prerequisites.
 - For DataOps, permission to read the **Custom Locations RP** service principal in the deployment tenant, or its object ID supplied by a tenant administrator.
 
+On Linux ARM64, run `bash scripts/install-powershell-arm64.sh` to install the latest stable PowerShell from Microsoft's binary archive without sudo, or append a version such as `7.6.10`. The installer verifies the published SHA-256 checksum and runtime architecture, stores versioned files under `~/.local/share/powershell`, and links `~/.local/bin/pwsh`. Ensure `~/.local/bin` is on your `PATH`. Native .NET dependencies must already be installed; missing dependencies cause runtime verification to fail before the link is changed.
+
 Authenticate both CLIs to the same tenant:
 
 ```powershell
